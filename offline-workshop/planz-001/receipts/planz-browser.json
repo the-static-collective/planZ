@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Human Terminal / MOTIF / JAR;VIS draft route and return, no automatic execution",
+    "Native planner recomputes alternate after hold",
+    "Actual Living Ground options prefill; no resource status invented",
+    "Atlas/Compost search draft; explicit search required",
+    "Native Reclamation task draft; explicit Add required; plan ready only on human report",
+    "Fresh browser context restores reports and exact replay",
+    "Custom plan crosses to coding school and Site Forge, separate local review"
+  ],
+  "errors": [],
+  "externals": [],
+  "scope": "synthetic browser interactions only; no real field acts"
+}
