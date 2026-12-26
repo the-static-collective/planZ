@@ -1,0 +1,74 @@
+{
+  "schema": "static-collective/planz-plan-record/v0",
+  "planId": "JUBILEE-PINCER-001",
+  "title": "Jubilee \u00b7 Two roots",
+  "ownerRepo": "the-static-collective/planZ",
+  "firstSeen": "2026-12-26",
+  "source": [
+    {
+      "kind": "branch",
+      "ref": "https://github.com/the-static-collective/planZ/tree/proposal/common-table-waseca-grand-plan-001",
+      "sha": "e57b227242d64d4e485540f6406ec63d21407e3c",
+      "note": "Existing Common Table proposal"
+    },
+    {
+      "kind": "branch",
+      "ref": "https://github.com/the-static-collective/planZ/tree/proposal/the-garden-master-shard-001",
+      "sha": "d0bcdf7d9fc40eef59deed560057c8579a69cb2a",
+      "note": "Existing Garden proposal; no site authority implied"
+    }
+  ],
+  "promise": {
+    "intent": "One small independently stewarded growing place in Minnesota and one in New Mexico. Share what works, not assumed rights.",
+    "deliverables": [
+      "Two independent field-review plans",
+      "Reusable offline planning seed",
+      "A plan-to-Workshop review loop"
+    ],
+    "acceptanceCriteria": [
+      "Both places have separate review gates; independent verification and participant consent remain outside the planner.",
+      "A held route is never counted as a completed obligation."
+    ]
+  },
+  "stage": "IMPLEMENTATION_PLAN",
+  "disposition": "HELD",
+  "evidence": {
+    "implementationRefs": [],
+    "descendantRefs": [],
+    "negativeSearches": [],
+    "notes": [
+      "No title, host, funding, application, or field activity verified."
+    ]
+  },
+  "remaining": {
+    "summary": "Review two independent local seeds with willing stewards; verify current information and permissions.",
+    "tasks": [
+      "Choose a willing local host",
+      "Check Farmamerica plot availability",
+      "Check community garden-kit route",
+      "Inventory soil, seeds and skills",
+      "Prepare one bounded garden and exchange plan",
+      "Confirm parcel authority and safe access",
+      "Find a willing locally eligible steward",
+      "Review native seed and site conditions",
+      "Check Healthy Soil route",
+      "Prepare one bounded restoration plan"
+    ],
+    "nextGate": "A voluntary host conversation and separate land-authority review",
+    "recoveryMode": "HOLD"
+  },
+  "relations": [
+    {
+      "type": "related",
+      "target": "GARDEN-TABLE-001",
+      "note": "Public attention map; independent governance"
+    },
+    {
+      "type": "related",
+      "target": "REGIONAL-HELP-001",
+      "note": "Local referral and permission first"
+    }
+  ],
+  "confidence": "MEDIUM",
+  "lastReviewed": "2026-12-26"
+}

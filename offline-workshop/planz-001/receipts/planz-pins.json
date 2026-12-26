@@ -1,0 +1,27 @@
+{
+  "donors/planz/motif-classical.mjs": {
+    "repo": "the-static-collective/planZ",
+    "commit": "a36ab06e2ac151a03b769bad9162a61946430270",
+    "path": "scripts/motif-classical.mjs",
+    "blob": "22d75c26039e5783b59cf71be02982428603128c",
+    "sha256": "ffbd4dbb4b3b6782b488fa0517b41f0e0de423290e2b6f21dc4c0346458f8876"
+  },
+  "web/planz-phase.mjs": {
+    "repo": "the-static-collective/planZ",
+    "commit": "52183eafe0daf311582c6016b37805ae24ef4ec6",
+    "path": "phaselift/engine.mjs",
+    "blob": "0b0254ddbb430bd0d3269f05412182fecd0169d4",
+    "sha256": "f5d83518e5d740e398f1da1e6e3ebcd564aedcb16f669d51bbd3269d0ff92d51"
+  },
+  "donors/planz/plan-record-v0.schema.json": {
+    "repo": "the-static-collective/planZ",
+    "commit": "336e03879fc230fcc3bea4b13c78f0f4919d13a0",
+    "path": "schema/plan-record-v0.schema.json",
+    "blob": "b10a2a475584b7702b2117588ac20818f90c1043",
+    "sha256": "97cf1da37f6a700472cb5642e8178b6e28dd5a8dc8d6457a94560dff0f46f7a0"
+  },
+  "web/planz-native.mjs": {
+    "derived_from": "donors/planz/motif-classical.mjs",
+    "sha256": "b7eb076d56058aaa5353fb2c0d2db087de4ae50dedfd0cd498c783709ad14099"
+  }
+}
